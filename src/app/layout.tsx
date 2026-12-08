@@ -26,7 +26,7 @@ const cormorant = Poppins({
 export async function generateMetadata(): Promise<Metadata> {
   const s = await getSettings();
   const siteUrl = s.seo.siteUrl || "https://ninfanayane.com.br";
-  const ogImage = absUrl(s, s.seo.ogImage || "/uploads/hero-desktop.webp");
+  const ogImage = absUrl(s, s.seo.ogImage || "/uploads/og-ninfa-nayane.jpg");
   return {
     metadataBase: new URL(siteUrl),
     title: {
@@ -52,10 +52,10 @@ export async function generateMetadata(): Promise<Metadata> {
       images: [
         {
           url: ogImage,
-          width: 1600,
-          height: 686,
+          width: 1200,
+          height: 630,
           alt: `${s.brandName} — ${s.brandTagline}`,
-          type: "image/webp",
+          type: "image/jpeg",
         },
       ],
     },

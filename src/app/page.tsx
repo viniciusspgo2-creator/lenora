@@ -131,7 +131,7 @@ export async function generateMetadata({
 
   const finalOg = ogImage
     ? absUrl(settings, ogImage)
-    : absUrl(settings, settings.seo.ogImage || '/uploads/hero-desktop.webp')
+    : absUrl(settings, settings.seo.ogImage || '/uploads/og-ninfa-nayane.jpg')
 
   return {
     title: title as string,
@@ -144,7 +144,7 @@ export async function generateMetadata({
       type: 'website',
       locale: 'pt_BR',
       url: baseCanonical(canonical),
-      images: [{ url: finalOg, width: 1600, height: 686, alt: settings.brandName, type: 'image/webp' }],
+      images: [{ url: finalOg, width: 1200, height: 630, alt: settings.brandName, type: 'image/jpeg' }],
     },
     twitter: {
       card: 'summary_large_image',

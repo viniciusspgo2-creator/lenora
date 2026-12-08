@@ -309,7 +309,7 @@ export function AdminSettings({ settings }: { settings: SiteSettings }) {
                 setContact((c) => ({ ...c, instagram: e.target.value }))
               }
               className="h-11"
-              placeholder="loja.lenora"
+              placeholder="ninfanayane1"
             />
           </Field>
           <Field label="Facebook (URL ou handle)">

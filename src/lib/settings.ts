@@ -107,7 +107,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
     phone: '62993220950',
     whatsapp: '5562993220950',
     email: 'Lojalenorah@gmail.com',
-    instagram: 'loja.lenora',
+    instagram: 'ninfanayane1',
     facebook: '',
     hours: 'Seg a Sex, 9h às 17h',
   },
@@ -125,7 +125,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
       'NINFA NAYANE: roupas femininas com curadoria premium. Cropped, blusa, body, regata, top canelado e tomara que caixa. Compra segura, envio rápido para todo Brasil e atendimento 100% online e personalizado.',
     keywords:
       'ninfa nayane, moda feminina, roupas femininas, cropped, blusa, body, regata, top canelado, tomara que caixa, catálogo online, moda premium goiania',
-    ogImage: '/uploads/hero-desktop.webp',
+    ogImage: '/uploads/og-ninfa-nayane.jpg',
     local: {
       streetAddress: 'Goiânia, GO',
       addressLocality: 'Goiânia',
@@ -139,7 +139,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
       taxId: '35.036.534/0001-52',
     },
     siteUrl: 'https://ninfanayane.com.br',
-    twitterHandle: 'loja.lenora',
+    twitterHandle: 'ninfanayane1',
   },
   analytics: {
     ga4Id: '', // preencha com G-XXXXXXXXXX ao ativar

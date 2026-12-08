@@ -61,12 +61,18 @@ export async function getSettings(): Promise<SiteSettings> {
   }
   cache = rowsToSettings(rows)
   // Rebranding aplicado em memória sem modificar as configurações salvas.
+  // O banco ainda guarda os valores da época "Loja Lenora" (ogImage antigo e
+  // Instagram antigo); forçar aqui garante a marca nova mesmo sem mexer no
+  // banco à mão e sem precisar entrar no painel admin.
   cache.brandName = 'NINFA NAYANE'
+  cache.contact = { ...cache.contact, instagram: 'ninfanayane1' }
   cache.seo = {
     ...cache.seo,
     title: cache.seo.title.replace(/Loja Lenora|LENORA|Lenora/g, 'NINFA NAYANE'),
     description: cache.seo.description.replace(/Loja Lenora|LENORA|Lenora/g, 'NINFA NAYANE'),
     keywords: cache.seo.keywords.replace(/loja lenora|Loja Lenora|LENORA|Lenora/gi, 'ninfa nayane'),
+    ogImage: '/uploads/og-ninfa-nayane.jpg',
+    twitterHandle: 'ninfanayane1',
     siteUrl: 'https://ninfanayane.com.br',
     local: {
       ...cache.seo.local,
